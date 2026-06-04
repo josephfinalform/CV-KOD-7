@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Form UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-section">
+      <h1 class="form-title">Create your account</h1>
+      <p class="form-subtitle">Fill in the details below to get started.</p>
+
+      <form novalidate>
+        <div class="field-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" placeholder="What should we call you?" aria-required="true" autocomplete="name">
+        </div>
+
+        <div class="field-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="john@doe.com" aria-required="true" aria-invalid="true" autocomplete="email">
+          <span class="error-msg" role="alert">Email is already taken</span>
+        </div>
+
+        <div class="field-group">
+          <label for="password">Enter Password</label>
+          <div class="input-wrapper">
+            <input type="password" id="password" placeholder="Enter your password" aria-required="true" autocomplete="new-password">
+            <button class="toggle-btn" type="button" aria-label="Show password" aria-pressed="false">
+              <svg class="eye-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="confirm-password">Confirm Password</label>
+          <div class="input-wrapper">
+            <input type="password" id="confirm-password" placeholder="Re-enter your password" aria-required="true" autocomplete="new-password">
+            <button class="toggle-btn" type="button" aria-label="Show password" aria-pressed="false">
+              <svg class="eye-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">Update Profile</button>
+      </form>
+    </div>
+
+    <div class="progress-section">
+      <div class="progress-card">
+        <div class="progress-circle">
+          <svg viewBox="0 0 120 120" class="progress-ring">
+            <defs>
+              <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7c5cfc" />
+                <stop offset="100%" stop-color="#ff6b6b" />
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="52" class="progress-bg" />
+            <circle cx="60" cy="60" r="52" class="progress-fill" style="stroke-dashoffset: calc(326.7 - (326.7 * 65) / 100);" />
+          </svg>
+          <div class="progress-text">
+            <span class="progress-value">65%</span>
+            <span class="progress-label">Profile<br>Completeness</span>
+          </div>
+        </div>
+
+        <ul class="task-list" role="list" aria-label="Profile completeness checklist">
+          <li class="task completed">
+            <span class="check-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            Create Account
+          </li>
+          <li class="task completed">
+            <span class="check-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            Update Roadmap Progress
+          </li>
+          <li class="task active">
+            <span class="check-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            Setup Public Profile
+          </li>
+          <li class="task">
+            <span class="check-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            Complete your first project
+          </li>
+          <li class="task">
+            <span class="check-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            Invite your Friends
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
